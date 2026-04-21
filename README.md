@@ -1,36 +1,138 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dilip Pal — Portfolio Website
 
-## Getting Started
+A modern, premium, interactive portfolio website built with **Next.js 14**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- 🌙 Dark/Light mode with smooth transitions
+- 🎬 Animated preloader with branded reveal
+- ⌨️ Typing animation hero section
+- 🎨 Glassmorphism UI elements throughout
+- 📱 Fully responsive (mobile-first design)
+- 🔍 SEO optimized with OpenGraph tags
+- 🧭 Scroll-spy navigation with active highlights
+- 🎯 Project filtering by category
+- 📋 Project detail modals
+- 🛡️ Security Labs section with terminal-style cards
+- 📊 Animated skill progress bars
+- 📅 Alternating timeline for experience/education
+- 💬 Testimonials section
+- 📈 GitHub stats section
+- 📧 Contact form with mailto integration
+- ⬆️ Floating back-to-top button
+- ✨ Micro-animations and hover effects everywhere
+- 🌫️ Noise texture overlay for premium feel
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Fonts**: Inter, Space Grotesk, JetBrains Mono (Google Fonts)
+
+## 📁 Project Structure
+
+```
+portfolio/
+├── src/
+│   ├── app/
+│   │   ├── globals.css          # Global styles + design system
+│   │   ├── layout.tsx           # Root layout with fonts + SEO
+│   │   └── page.tsx             # Main page composing all sections
+│   ├── components/
+│   │   ├── ThemeProvider.tsx     # Dark/Light mode context
+│   │   ├── Preloader.tsx        # Animated loading screen
+│   │   ├── Navbar.tsx           # Sticky nav with scroll spy
+│   │   ├── Hero.tsx             # Hero with typing effect
+│   │   ├── About.tsx            # Bio + stats + focus areas
+│   │   ├── Skills.tsx           # Categorized skill cards
+│   │   ├── Projects.tsx         # Filterable projects + modal
+│   │   ├── SecurityLabs.tsx     # Pentest labs showcase
+│   │   ├── Experience.tsx       # Timeline section
+│   │   ├── Achievements.tsx     # Certifications + achievements
+│   │   ├── CurrentlyLearning.tsx# Learning progress section
+│   │   ├── GitHubStats.tsx      # GitHub profile stats
+│   │   ├── Testimonials.tsx     # Testimonial cards
+│   │   ├── Contact.tsx          # Contact form + social links
+│   │   └── Footer.tsx           # Footer + back-to-top
+│   └── data/
+│       └── portfolio.ts         # All portfolio content/data
+├── tailwind.config.ts           # Extended Tailwind config
+├── postcss.config.mjs           # PostCSS config
+├── tsconfig.json                # TypeScript config
+├── next.config.mjs              # Next.js config
+└── package.json                 # Dependencies
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Prerequisites
+- Node.js 18+ installed
+- npm or yarn
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Installation
 
-## Learn More
+```bash
+# Clone the repo
+git clone https://github.com/Legend-coding/Portfolio.git
+cd Portfolio
 
-To learn more about Next.js, take a look at the following resources:
+# Install dependencies
+npm install
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Run development server
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Deploy on Vercel
+### Build for Production
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run build
+npm start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌐 Deploy to Vercel
+
+The easiest way to deploy this portfolio:
+
+1. Push your code to GitHub
+2. Go to [vercel.com](https://vercel.com) and sign in with GitHub
+3. Click **"New Project"**
+4. Import your portfolio repository
+5. Click **"Deploy"** — Vercel auto-detects Next.js
+6. Your site will be live at `your-project.vercel.app`
+
+### Custom Domain (Optional)
+1. In Vercel dashboard, go to **Settings > Domains**
+2. Add your custom domain
+3. Update DNS records as instructed by Vercel
+
+## 📝 Customization
+
+All portfolio content is centralized in `src/data/portfolio.ts`:
+
+- **Personal info**: Name, email, social links
+- **Skills**: Categories and individual skills
+- **Projects**: All project details
+- **Timeline**: Experience and education entries
+- **Achievements**: Certifications and accomplishments
+- **Security Labs**: Security research projects
+- **Testimonials**: Testimonial content
+
+Simply edit this file to update your portfolio content without touching any component code.
+
+## 📄 Adding Your Resume
+
+Place your resume PDF file at `public/resume.pdf` to enable the "Download Resume" button.
+
+## 📜 License
+
+MIT License — feel free to use this as a template for your own portfolio.
+
+---
+
+Made with ❤️ by **Dilip Pal**
